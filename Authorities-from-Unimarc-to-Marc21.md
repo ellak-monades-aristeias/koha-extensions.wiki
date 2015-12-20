@@ -4,3 +4,6 @@
 
 # Υλοποίηση
 
+Στο repository [koha-authorities-convert](https://github.com/kanellov/koha-authorities-convert) βρίσκεται η υλοποίηση ενός Koha plugin το οποίο επιτρέπει την μετατροπή των authorities από Unimarc σε MARC21. 
+
+- [Αρχείο εγκατάστασης plugin](https://github.com/kanellov/koha-authorities-convert/blob/master/plugin.kpz?raw=true)
